@@ -1,0 +1,18 @@
+server:
+    port: 9999
+spring:
+    application:
+        name: Webservice_Session02
+    datasource:
+        driver-class-name: org.postgresql.Driver
+        password: 15092004
+        url: jdbc:postgresql://localhost:5432/db_jb_ioc_260310_ss02
+        username: postgres
+    jpa:
+        hibernate:
+            ddl-auto: update
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.PostgreSQLDialect
+                format_sql: true
+        show-sql: true
